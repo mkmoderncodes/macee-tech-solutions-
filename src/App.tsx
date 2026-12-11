@@ -21,9 +21,9 @@ const services = [
 
 const projects = [
   { number: '01', name: 'eMargric', type: 'Agricultural marketplace', desc: 'A digital marketplace connecting farmers, buyers and transporters across Ghana.', tag: 'Agriculture · Marketplace', url: 'https://emargric.vercel.app/', initials: 'eM', tone: 'green' },
-  { number: '02', name: 'Meaningful', type: 'Social networking platform', desc: 'A platform designed to encourage thoughtful conversations, understanding and common ground.', tag: 'Community · Social', url: '', initials: 'M', tone: 'blue' },
-  { number: '03', name: 'MandyMac', type: 'Marketplace platform', desc: 'A marketplace experience with seller-focused tools and room for customer loyalty features.', tag: 'Commerce · Marketplace', url: '', initials: 'MM', tone: 'gold' },
-  { number: '04', name: 'School Management Systems', type: 'Education technology', desc: 'Digital solutions for school administration, collections and financial management.', tag: 'Education · Management', url: 'https://schoolflow-rosy.vercel.app/', initials: 'SMS', tone: 'violet' },
+  { number: '02', name: 'Meaningful', type: 'Social networking platform', desc: 'A platform designed to encourage thoughtful conversations, understanding and common ground.', tag: 'Community · Social', url: 'https://meaningful-network.vercel.app/', initials: 'M', tone: 'blue' },
+  { number: '03', name: 'MandyMac', type: 'Marketplace platform', desc: 'A marketplace experience with seller-focused tools and room for customer loyalty features.', tag: 'Commerce · Marketplace', url: 'https://mandymac.vercel.app/', initials: 'MM', tone: 'gold' },
+  { number: '04', name: 'School Management Systems', type: 'Education technology', desc: 'Digital solutions for school administration, collections and financial management.', tag: 'Education · Management', url: 'https://school-website-self-seven.vercel.app/', initials: 'SMS', tone: 'violet' },
 ]
 
 function App() {
